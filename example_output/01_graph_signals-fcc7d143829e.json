@@ -1,0 +1,355 @@
+{
+  "schema_version": "1.0",
+  "document_id": "pdf-fcc7d143829e8ba93bb81867",
+  "sha256": "fcc7d143829e8ba93bb818678116ad12f7f4f8639d45b27511eb7d6b22d6bcfa",
+  "source_file": "01_graph_signals.pdf",
+  "page_count": 2,
+  "extraction_mode": "plain",
+  "status": "ok",
+  "metadata": {
+    "/Title": "Graph Signals for Document Retrieval",
+    "/Author": "Mira Chen; Daniel Park",
+    "/Keywords": "",
+    "/Subject": "Synthetic fixture; not a real research paper"
+  },
+  "title": "Graph Signals for Document Retrieval",
+  "title_source": "pdf_metadata",
+  "title_evidence": [
+    {
+      "page": 1,
+      "line": 1,
+      "text": "Graph Signals for Document Retrieval"
+    }
+  ],
+  "authors": [
+    "Mira Chen",
+    "Daniel Park"
+  ],
+  "authors_raw": "Mira Chen; Daniel Park",
+  "authors_source": "pdf_metadata",
+  "authors_evidence": [
+    {
+      "page": 1,
+      "line": 2,
+      "text": "Mira Chen; Daniel Park"
+    }
+  ],
+  "preamble": [
+    {
+      "page": 1,
+      "line": 1,
+      "text": "Graph Signals for Document Retrieval"
+    },
+    {
+      "page": 1,
+      "line": 2,
+      "text": "Mira Chen; Daniel Park"
+    },
+    {
+      "page": 1,
+      "line": 3,
+      "text": "Department of Computer Science, Example University"
+    }
+  ],
+  "abstract": "We evaluate a synthetic graph signal for document retrieval. A sparse benchmark illustrates the test pipeline without empirical claims.",
+  "abstract_evidence": [
+    {
+      "page": 1,
+      "line": 4,
+      "text": "Abstract: We evaluate a synthetic graph signal for document retrieval."
+    },
+    {
+      "page": 1,
+      "line": 5,
+      "text": "A sparse benchmark illustrates the test pipeline without empirical claims."
+    }
+  ],
+  "keywords": [
+    "graph retrieval",
+    "sparse indexing",
+    "evaluation"
+  ],
+  "keywords_evidence": [
+    {
+      "page": 1,
+      "line": 6,
+      "text": "Keywords: graph retrieval; sparse indexing; evaluation"
+    }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "heading": "1 Introduction",
+      "level": 1,
+      "heading_evidence": {
+        "page": 1,
+        "line": 7,
+        "text": "1 Introduction"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The sparse approach is described in [1]. A ranking overview is in [2].",
+          "evidence": {
+            "page": 1,
+            "line": 8,
+            "text": "The sparse approach is described in [1]. A ranking overview is in [2]."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "heading": "2 Methods",
+      "level": 1,
+      "heading_evidence": {
+        "page": 1,
+        "line": 9,
+        "text": "2 Methods"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "We define a score using two input values.",
+          "evidence": {
+            "page": 1,
+            "line": 10,
+            "text": "We define a score using two input values."
+          }
+        },
+        {
+          "type": "equation",
+          "ref": "e1",
+          "text": "[公式 1]",
+          "evidence": {
+            "page": 1,
+            "line": 11,
+            "text": "s = x + y (1)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "heading": "2.1 Evaluation",
+      "level": 2,
+      "heading_evidence": {
+        "page": 1,
+        "line": 12,
+        "text": "2.1 Evaluation"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Four fixture values are plotted in the chart.",
+          "evidence": {
+            "page": 1,
+            "line": 13,
+            "text": "Four fixture values are plotted in the chart."
+          }
+        },
+        {
+          "type": "caption",
+          "ref": "c1",
+          "text": "Figure 1: Synthetic retrieval scores",
+          "evidence": {
+            "page": 1,
+            "line": 14,
+            "text": "Figure 1: Synthetic retrieval scores"
+          }
+        },
+        {
+          "type": "caption",
+          "ref": "c2",
+          "text": "Table 1: Fixture parameter settings",
+          "evidence": {
+            "page": 1,
+            "line": 15,
+            "text": "Table 1: Fixture parameter settings"
+          }
+        },
+        {
+          "type": "text",
+          "text": "Parameters: x = 1; y = 2.",
+          "evidence": {
+            "page": 1,
+            "line": 16,
+            "text": "Parameters: x = 1; y = 2."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "heading": "3 Results",
+      "level": 1,
+      "heading_evidence": {
+        "page": 2,
+        "line": 1,
+        "text": "3 Results"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The illustrative values demonstrate parsing, not scientific findings.",
+          "evidence": {
+            "page": 2,
+            "line": 2,
+            "text": "The illustrative values demonstrate parsing, not scientific findings."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "heading": "4 Conclusion",
+      "level": 1,
+      "heading_evidence": {
+        "page": 2,
+        "line": 3,
+        "text": "4 Conclusion"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The fixture shows that [1, 2] may share a research vocabulary.",
+          "evidence": {
+            "page": 2,
+            "line": 4,
+            "text": "The fixture shows that [1, 2] may share a research vocabulary."
+          }
+        }
+      ]
+    }
+  ],
+  "captions": [
+    {
+      "id": "c1",
+      "kind": "figure",
+      "label": "1",
+      "caption": "Synthetic retrieval scores",
+      "text": "Figure 1: Synthetic retrieval scores",
+      "section_id": "s3",
+      "evidence": {
+        "page": 1,
+        "line": 14,
+        "text": "Figure 1: Synthetic retrieval scores"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "table",
+      "label": "1",
+      "caption": "Fixture parameter settings",
+      "text": "Table 1: Fixture parameter settings",
+      "section_id": "s3",
+      "evidence": {
+        "page": 1,
+        "line": 15,
+        "text": "Table 1: Fixture parameter settings"
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "e1",
+      "label": "1",
+      "raw_text": "s = x + y (1)",
+      "section_id": "s2",
+      "evidence": {
+        "page": 1,
+        "line": 11,
+        "text": "s = x + y (1)"
+      }
+    }
+  ],
+  "references": [
+    {
+      "id": "r1",
+      "label": "1",
+      "text": "Lin, R. (2025). Sparse Indexing for Research Archives. Fixture Notes.",
+      "year": "2025",
+      "doi": null,
+      "title_hint": "Sparse Indexing for Research Archives",
+      "evidence": [
+        {
+          "page": 2,
+          "line": 6,
+          "text": "[1] Lin, R. (2025). Sparse Indexing for Research Archives. Fixture Notes."
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "label": "2",
+      "text": "Rivera, P. (2024). Synthetic ranking primer. Fixture Notes.",
+      "year": "2024",
+      "doi": null,
+      "title_hint": "Synthetic ranking primer",
+      "evidence": [
+        {
+          "page": 2,
+          "line": 7,
+          "text": "[2] Rivera, P. (2024). Synthetic ranking primer. Fixture Notes."
+        }
+      ]
+    }
+  ],
+  "citation_mentions": [
+    {
+      "type": "numeric",
+      "marker": "[1]",
+      "labels": [
+        "1"
+      ],
+      "section_id": "s1",
+      "evidence": {
+        "page": 1,
+        "line": 8,
+        "text": "The sparse approach is described in [1]. A ranking overview is in [2]."
+      },
+      "reference_ids": [
+        "r1"
+      ],
+      "unresolved_labels": []
+    },
+    {
+      "type": "numeric",
+      "marker": "[2]",
+      "labels": [
+        "2"
+      ],
+      "section_id": "s1",
+      "evidence": {
+        "page": 1,
+        "line": 8,
+        "text": "The sparse approach is described in [1]. A ranking overview is in [2]."
+      },
+      "reference_ids": [
+        "r2"
+      ],
+      "unresolved_labels": []
+    },
+    {
+      "type": "numeric",
+      "marker": "[1, 2]",
+      "labels": [
+        "1",
+        "2"
+      ],
+      "section_id": "s5",
+      "evidence": {
+        "page": 2,
+        "line": 4,
+        "text": "The fixture shows that [1, 2] may share a research vocabulary."
+      },
+      "reference_ids": [
+        "r1",
+        "r2"
+      ],
+      "unresolved_labels": []
+    }
+  ],
+  "warnings": [],
+  "extracted_line_count": 23
+}

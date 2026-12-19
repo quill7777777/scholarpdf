@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0",
+  "directed": true,
+  "nodes": [
+    {
+      "id": "pdf-fcc7d143829e8ba93bb81867",
+      "type": "document",
+      "label": "Graph Signals for Document Retrieval",
+      "source_file": "01_graph_signals.pdf"
+    },
+    {
+      "id": "pdf-ad34dd7bc811149833103c36",
+      "type": "document",
+      "label": "Sparse Indexing for Research Archives",
+      "source_file": "02_sparse_index.pdf"
+    },
+    {
+      "id": "pdf-ee3982e915d09dd06e3d7964",
+      "type": "document",
+      "label": "学术文档检索的融合评估",
+      "source_file": "03_chinese_eval.pdf"
+    },
+    {
+      "id": "ref-7d9f76e44490d396e1e5c3dc",
+      "type": "external_reference",
+      "label": "Synthetic ranking primer",
+      "doi": null,
+      "text": "Rivera, P. (2024). Synthetic ranking primer. Fixture Notes."
+    },
+    {
+      "id": "ref-172039461e870aa52732b427",
+      "type": "external_reference",
+      "label": "Synthetic archive design",
+      "doi": null,
+      "text": "Khan, S. (2023). Synthetic archive design. Fixture Notes."
+    }
+  ],
+  "edges": [
+    {
+      "source": "pdf-fcc7d143829e8ba93bb81867",
+      "target": "pdf-ad34dd7bc811149833103c36",
+      "type": "cites",
+      "reference_id": "r1",
+      "reference_label": "1",
+      "resolution": "title_in_reference",
+      "resolved_to_local": true,
+      "inline_mentions": 2,
+      "evidence": [
+        {
+          "page": 2,
+          "line": 6,
+          "text": "[1] Lin, R. (2025). Sparse Indexing for Research Archives. Fixture Notes."
+        }
+      ]
+    },
+    {
+      "source": "pdf-fcc7d143829e8ba93bb81867",
+      "target": "ref-7d9f76e44490d396e1e5c3dc",
+      "type": "cites",
+      "reference_id": "r2",
+      "reference_label": "2",
+      "resolution": "unresolved",
+      "resolved_to_local": false,
+      "inline_mentions": 2,
+      "evidence": [
+        {
+          "page": 2,
+          "line": 7,
+          "text": "[2] Rivera, P. (2024). Synthetic ranking primer. Fixture Notes."
+        }
+      ]
+    },
+    {
+      "source": "pdf-ad34dd7bc811149833103c36",
+      "target": "pdf-fcc7d143829e8ba93bb81867",
+      "type": "cites",
+      "reference_id": "r1",
+      "reference_label": null,
+      "resolution": "title_in_reference",
+      "resolved_to_local": true,
+      "inline_mentions": 1,
+      "evidence": [
+        {
+          "page": 1,
+          "line": 23,
+          "text": "Chen, M. (2025). Graph Signals for"
+        },
+        {
+          "page": 1,
+          "line": 24,
+          "text": "Document Retrieval. Fixture Notes."
+        }
+      ]
+    },
+    {
+      "source": "pdf-ad34dd7bc811149833103c36",
+      "target": "ref-172039461e870aa52732b427",
+      "type": "cites",
+      "reference_id": "r2",
+      "reference_label": null,
+      "resolution": "unresolved",
+      "resolved_to_local": false,
+      "inline_mentions": 0,
+      "evidence": [
+        {
+          "page": 1,
+          "line": 25,
+          "text": "Khan, S. (2023). Synthetic archive design."
+        },
+        {
+          "page": 1,
+          "line": 26,
+          "text": "Fixture Notes."
+        }
+      ]
+    },
+    {
+      "source": "pdf-ee3982e915d09dd06e3d7964",
+      "target": "pdf-fcc7d143829e8ba93bb81867",
+      "type": "cites",
+      "reference_id": "r1",
+      "reference_label": "1",
+      "resolution": "title_in_reference",
+      "resolved_to_local": true,
+      "inline_mentions": 1,
+      "evidence": [
+        {
+          "page": 1,
+          "line": 18,
+          "text": "[1] Chen, M. (2025). Graph Signals for Document Retrieval. Fixture Notes."
+        }
+      ]
+    },
+    {
+      "source": "pdf-ee3982e915d09dd06e3d7964",
+      "target": "pdf-ad34dd7bc811149833103c36",
+      "type": "cites",
+      "reference_id": "r2",
+      "reference_label": "2",
+      "resolution": "title_in_reference",
+      "resolved_to_local": true,
+      "inline_mentions": 1,
+      "evidence": [
+        {
+          "page": 1,
+          "line": 19,
+          "text": "[2] Lin, R. (2025). Sparse Indexing for Research Archives. Fixture Notes."
+        }
+      ]
+    }
+  ]
+}

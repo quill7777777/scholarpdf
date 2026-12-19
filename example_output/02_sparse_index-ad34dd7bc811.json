@@ -1,0 +1,339 @@
+{
+  "schema_version": "1.0",
+  "document_id": "pdf-ad34dd7bc811149833103c36",
+  "sha256": "ad34dd7bc811149833103c363ff5da8f0bb99ec239437e0c59c1e372da22a503",
+  "source_file": "02_sparse_index.pdf",
+  "page_count": 1,
+  "extraction_mode": "plain",
+  "status": "ok",
+  "metadata": {
+    "/Title": "",
+    "/Author": "",
+    "/Keywords": "",
+    "/Subject": "Synthetic fixture; not a real research paper"
+  },
+  "title": "Sparse Indexing for Research Archives",
+  "title_source": "heuristic",
+  "title_evidence": [
+    {
+      "page": 1,
+      "line": 1,
+      "text": "Sparse Indexing for Research Archives"
+    }
+  ],
+  "authors": [
+    "Rui Lin",
+    "Alex Ortiz"
+  ],
+  "authors_raw": "Rui Lin; Alex Ortiz",
+  "authors_source": "heuristic",
+  "authors_evidence": [
+    {
+      "page": 1,
+      "line": 2,
+      "text": "Authors: Rui Lin; Alex Ortiz"
+    }
+  ],
+  "preamble": [
+    {
+      "page": 1,
+      "line": 1,
+      "text": "Sparse Indexing for Research Archives"
+    },
+    {
+      "page": 1,
+      "line": 2,
+      "text": "Authors: Rui Lin; Alex Ortiz"
+    },
+    {
+      "page": 1,
+      "line": 3,
+      "text": "Example University"
+    }
+  ],
+  "abstract": "This fixture uses a sparse index to organize research archives. Its goal is to test two-column text extraction.",
+  "abstract_evidence": [
+    {
+      "page": 1,
+      "line": 4,
+      "text": "Abstract - This fixture uses a sparse index to organize research archives."
+    },
+    {
+      "page": 1,
+      "line": 5,
+      "text": "Its goal is to test two-column text extraction."
+    }
+  ],
+  "keywords": [
+    "sparse indexing",
+    "archives",
+    "evaluation"
+  ],
+  "keywords_evidence": [
+    {
+      "page": 1,
+      "line": 6,
+      "text": "Keywords: sparse indexing, archives, evaluation"
+    }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "heading": "Introduction",
+      "level": 1,
+      "heading_evidence": {
+        "page": 1,
+        "line": 7,
+        "text": "Introduction"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "A sparse index stores selected terms.",
+          "evidence": {
+            "page": 1,
+            "line": 8,
+            "text": "A sparse index stores selected terms."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "heading": "Methods",
+      "level": 1,
+      "heading_evidence": {
+        "page": 1,
+        "line": 9,
+        "text": "Methods"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The score combines two signals.",
+          "evidence": {
+            "page": 1,
+            "line": 10,
+            "text": "The score combines two signals."
+          }
+        },
+        {
+          "type": "equation",
+          "ref": "e1",
+          "text": "[公式 2]",
+          "evidence": {
+            "page": 1,
+            "line": 11,
+            "text": "q = a * b (2)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "heading": "Results",
+      "level": 1,
+      "heading_evidence": {
+        "page": 1,
+        "line": 12,
+        "text": "Results"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "This diagram illustrates a fixture.",
+          "evidence": {
+            "page": 1,
+            "line": 13,
+            "text": "This diagram illustrates a fixture."
+          }
+        },
+        {
+          "type": "caption",
+          "ref": "c1",
+          "text": "Fig. 2. Two-column fixture diagram",
+          "evidence": {
+            "page": 1,
+            "line": 14,
+            "text": "Fig. 2. Two-column fixture diagram"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "heading": "Discussion",
+      "level": 1,
+      "heading_evidence": {
+        "page": 1,
+        "line": 15,
+        "text": "Discussion"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "See Chen (2025) for another fixture.",
+          "evidence": {
+            "page": 1,
+            "line": 16,
+            "text": "See Chen (2025) for another fixture."
+          }
+        },
+        {
+          "type": "caption",
+          "ref": "c2",
+          "text": "Table 2: Index example",
+          "evidence": {
+            "page": 1,
+            "line": 17,
+            "text": "Table 2: Index example"
+          }
+        },
+        {
+          "type": "text",
+          "text": "Term Frequency",
+          "evidence": {
+            "page": 1,
+            "line": 18,
+            "text": "Term Frequency"
+          }
+        },
+        {
+          "type": "text",
+          "text": "alpha 3",
+          "evidence": {
+            "page": 1,
+            "line": 19,
+            "text": "alpha 3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "heading": "Conclusion",
+      "level": 1,
+      "heading_evidence": {
+        "page": 1,
+        "line": 20,
+        "text": "Conclusion"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The fixture supports structural tests.",
+          "evidence": {
+            "page": 1,
+            "line": 21,
+            "text": "The fixture supports structural tests."
+          }
+        }
+      ]
+    }
+  ],
+  "captions": [
+    {
+      "id": "c1",
+      "kind": "figure",
+      "label": "2",
+      "caption": "Two-column fixture diagram",
+      "text": "Fig. 2. Two-column fixture diagram",
+      "section_id": "s3",
+      "evidence": {
+        "page": 1,
+        "line": 14,
+        "text": "Fig. 2. Two-column fixture diagram"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "table",
+      "label": "2",
+      "caption": "Index example",
+      "text": "Table 2: Index example",
+      "section_id": "s4",
+      "evidence": {
+        "page": 1,
+        "line": 17,
+        "text": "Table 2: Index example"
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "e1",
+      "label": "2",
+      "raw_text": "q = a * b (2)",
+      "section_id": "s2",
+      "evidence": {
+        "page": 1,
+        "line": 11,
+        "text": "q = a * b (2)"
+      }
+    }
+  ],
+  "references": [
+    {
+      "id": "r1",
+      "label": null,
+      "text": "Chen, M. (2025). Graph Signals for Document Retrieval. Fixture Notes.",
+      "year": "2025",
+      "doi": null,
+      "title_hint": "Graph Signals for Document Retrieval",
+      "evidence": [
+        {
+          "page": 1,
+          "line": 23,
+          "text": "Chen, M. (2025). Graph Signals for"
+        },
+        {
+          "page": 1,
+          "line": 24,
+          "text": "Document Retrieval. Fixture Notes."
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "label": null,
+      "text": "Khan, S. (2023). Synthetic archive design. Fixture Notes.",
+      "year": "2023",
+      "doi": null,
+      "title_hint": "Synthetic archive design",
+      "evidence": [
+        {
+          "page": 1,
+          "line": 25,
+          "text": "Khan, S. (2023). Synthetic archive design."
+        },
+        {
+          "page": 1,
+          "line": 26,
+          "text": "Fixture Notes."
+        }
+      ]
+    }
+  ],
+  "citation_mentions": [
+    {
+      "type": "author_year",
+      "marker": "Chen (2025)",
+      "labels": [],
+      "section_id": "s4",
+      "evidence": {
+        "page": 1,
+        "line": 16,
+        "text": "See Chen (2025) for another fixture."
+      },
+      "reference_ids": [
+        "r1"
+      ],
+      "unresolved_labels": []
+    }
+  ],
+  "warnings": [
+    "标题由版面顺序启发式推断，请核对。",
+    "作者由启发式推断，请核对姓名及机构。"
+  ],
+  "extracted_line_count": 26
+}

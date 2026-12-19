@@ -1,0 +1,143 @@
+[
+  {
+    "file": "01_graph_signals.pdf",
+    "pages": 2,
+    "title": "Graph Signals for Document Retrieval",
+    "authors": [
+      "Mira Chen",
+      "Daniel Park"
+    ],
+    "abstract": "We evaluate a synthetic graph signal for document retrieval. A sparse benchmark illustrates the test pipeline without empirical claims.",
+    "keywords": [
+      "graph retrieval",
+      "sparse indexing",
+      "evaluation"
+    ],
+    "sections": [
+      "1 Introduction",
+      "2 Methods",
+      "2.1 Evaluation",
+      "3 Results",
+      "4 Conclusion"
+    ],
+    "captions": [
+      [
+        "figure",
+        "1",
+        "Synthetic retrieval scores"
+      ],
+      [
+        "table",
+        "1",
+        "Fixture parameter settings"
+      ]
+    ],
+    "equations": [
+      [
+        "1",
+        "s = x + y (1)"
+      ]
+    ],
+    "references": [
+      "Lin, R. (2025). Sparse Indexing for Research Archives. Fixture Notes.",
+      "Rivera, P. (2024). Synthetic ranking primer. Fixture Notes."
+    ],
+    "local_targets": [
+      "Sparse Indexing for Research Archives"
+    ]
+  },
+  {
+    "file": "02_sparse_index.pdf",
+    "pages": 1,
+    "title": "Sparse Indexing for Research Archives",
+    "authors": [
+      "Rui Lin",
+      "Alex Ortiz"
+    ],
+    "abstract": "This fixture uses a sparse index to organize research archives. Its goal is to test two-column text extraction.",
+    "keywords": [
+      "sparse indexing",
+      "archives",
+      "evaluation"
+    ],
+    "sections": [
+      "Introduction",
+      "Methods",
+      "Results",
+      "Discussion",
+      "Conclusion"
+    ],
+    "captions": [
+      [
+        "figure",
+        "2",
+        "Two-column fixture diagram"
+      ],
+      [
+        "table",
+        "2",
+        "Index example"
+      ]
+    ],
+    "equations": [
+      [
+        "2",
+        "q = a * b (2)"
+      ]
+    ],
+    "references": [
+      "Chen, M. (2025). Graph Signals for Document Retrieval. Fixture Notes.",
+      "Khan, S. (2023). Synthetic archive design. Fixture Notes."
+    ],
+    "local_targets": [
+      "Graph Signals for Document Retrieval"
+    ]
+  },
+  {
+    "file": "03_chinese_eval.pdf",
+    "pages": 1,
+    "title": "学术文档检索的融合评估",
+    "authors": [
+      "张明",
+      "李华"
+    ],
+    "abstract": "本样本用于检验中文标题、摘要及章节的结构化提取。 所有内容均为人工构造，不代表真实实验结论。",
+    "keywords": [
+      "文档检索",
+      "融合评估",
+      "sparse indexing"
+    ],
+    "sections": [
+      "一、引言",
+      "二、方法",
+      "三、结果",
+      "四、结论"
+    ],
+    "captions": [
+      [
+        "figure",
+        "1",
+        "融合得分示意"
+      ],
+      [
+        "table",
+        "1",
+        "虚构变量设置"
+      ]
+    ],
+    "equations": [
+      [
+        "3",
+        "z = x + y (3)"
+      ]
+    ],
+    "references": [
+      "Chen, M. (2025). Graph Signals for Document Retrieval. Fixture Notes.",
+      "Lin, R. (2025). Sparse Indexing for Research Archives. Fixture Notes."
+    ],
+    "local_targets": [
+      "Graph Signals for Document Retrieval",
+      "Sparse Indexing for Research Archives"
+    ]
+  }
+]

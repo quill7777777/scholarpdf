@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "inputs": 3,
+  "processed_unique": 3,
+  "items": [
+    {
+      "source": "samples/01_graph_signals.pdf",
+      "document_id": "pdf-fcc7d143829e8ba93bb81867",
+      "status": "ok",
+      "json": "01_graph_signals-fcc7d143829e.json",
+      "markdown": "01_graph_signals-fcc7d143829e.md",
+      "warnings": []
+    },
+    {
+      "source": "samples/02_sparse_index.pdf",
+      "document_id": "pdf-ad34dd7bc811149833103c36",
+      "status": "ok",
+      "json": "02_sparse_index-ad34dd7bc811.json",
+      "markdown": "02_sparse_index-ad34dd7bc811.md",
+      "warnings": [
+        "标题由版面顺序启发式推断，请核对。",
+        "作者由启发式推断，请核对姓名及机构。"
+      ]
+    },
+    {
+      "source": "samples/03_chinese_eval.pdf",
+      "document_id": "pdf-ee3982e915d09dd06e3d7964",
+      "status": "ok",
+      "json": "03_chinese_eval-ee3982e915d0.json",
+      "markdown": "03_chinese_eval-ee3982e915d0.md",
+      "warnings": []
+    }
+  ],
+  "errors": [],
+  "citation_graph": "citation_graph.json",
+  "keyword_graph": "keyword_graph.json"
+}

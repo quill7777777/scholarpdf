@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0",
+  "directed": false,
+  "nodes": [
+    {
+      "id": "pdf-fcc7d143829e8ba93bb81867",
+      "type": "document",
+      "label": "Graph Signals for Document Retrieval"
+    },
+    {
+      "id": "kw:graph retrieval",
+      "type": "keyword",
+      "label": "graph retrieval",
+      "document_frequency": 1
+    },
+    {
+      "id": "kw:sparse indexing",
+      "type": "keyword",
+      "label": "sparse indexing",
+      "document_frequency": 3
+    },
+    {
+      "id": "kw:evaluation",
+      "type": "keyword",
+      "label": "evaluation",
+      "document_frequency": 2
+    },
+    {
+      "id": "pdf-ad34dd7bc811149833103c36",
+      "type": "document",
+      "label": "Sparse Indexing for Research Archives"
+    },
+    {
+      "id": "kw:archives",
+      "type": "keyword",
+      "label": "archives",
+      "document_frequency": 1
+    },
+    {
+      "id": "pdf-ee3982e915d09dd06e3d7964",
+      "type": "document",
+      "label": "学术文档检索的融合评估"
+    },
+    {
+      "id": "kw:文档检索",
+      "type": "keyword",
+      "label": "文档检索",
+      "document_frequency": 1
+    },
+    {
+      "id": "kw:融合评估",
+      "type": "keyword",
+      "label": "融合评估",
+      "document_frequency": 1
+    }
+  ],
+  "edges": [
+    {
+      "source": "pdf-fcc7d143829e8ba93bb81867",
+      "target": "kw:graph retrieval",
+      "type": "has_keyword",
+      "weight": 1,
+      "method": "declared"
+    },
+    {
+      "source": "pdf-fcc7d143829e8ba93bb81867",
+      "target": "kw:sparse indexing",
+      "type": "has_keyword",
+      "weight": 1,
+      "method": "declared"
+    },
+    {
+      "source": "pdf-fcc7d143829e8ba93bb81867",
+      "target": "kw:evaluation",
+      "type": "has_keyword",
+      "weight": 1,
+      "method": "declared"
+    },
+    {
+      "source": "pdf-ad34dd7bc811149833103c36",
+      "target": "kw:sparse indexing",
+      "type": "has_keyword",
+      "weight": 1,
+      "method": "declared"
+    },
+    {
+      "source": "pdf-ad34dd7bc811149833103c36",
+      "target": "kw:archives",
+      "type": "has_keyword",
+      "weight": 1,
+      "method": "declared"
+    },
+    {
+      "source": "pdf-ad34dd7bc811149833103c36",
+      "target": "kw:evaluation",
+      "type": "has_keyword",
+      "weight": 1,
+      "method": "declared"
+    },
+    {
+      "source": "pdf-ee3982e915d09dd06e3d7964",
+      "target": "kw:文档检索",
+      "type": "has_keyword",
+      "weight": 1,
+      "method": "declared"
+    },
+    {
+      "source": "pdf-ee3982e915d09dd06e3d7964",
+      "target": "kw:融合评估",
+      "type": "has_keyword",
+      "weight": 1,
+      "method": "declared"
+    },
+    {
+      "source": "pdf-ee3982e915d09dd06e3d7964",
+      "target": "kw:sparse indexing",
+      "type": "has_keyword",
+      "weight": 1,
+      "method": "declared"
+    },
+    {
+      "source": "kw:archives",
+      "target": "kw:evaluation",
+      "type": "co_occurs",
+      "weight": 1
+    },
+    {
+      "source": "kw:archives",
+      "target": "kw:sparse indexing",
+      "type": "co_occurs",
+      "weight": 1
+    },
+    {
+      "source": "kw:evaluation",
+      "target": "kw:graph retrieval",
+      "type": "co_occurs",
+      "weight": 1
+    },
+    {
+      "source": "kw:evaluation",
+      "target": "kw:sparse indexing",
+      "type": "co_occurs",
+      "weight": 2
+    },
+    {
+      "source": "kw:graph retrieval",
+      "target": "kw:sparse indexing",
+      "type": "co_occurs",
+      "weight": 1
+    },
+    {
+      "source": "kw:sparse indexing",
+      "target": "kw:文档检索",
+      "type": "co_occurs",
+      "weight": 1
+    },
+    {
+      "source": "kw:sparse indexing",
+      "target": "kw:融合评估",
+      "type": "co_occurs",
+      "weight": 1
+    },
+    {
+      "source": "kw:文档检索",
+      "target": "kw:融合评估",
+      "type": "co_occurs",
+      "weight": 1
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+test_author_year (test_scholarpdf.ScholarPDFTests.test_author_year) ... ok
+test_blank_page_warning (test_scholarpdf.ScholarPDFTests.test_blank_page_warning) ... ok
+test_duplicate_input (test_scholarpdf.ScholarPDFTests.test_duplicate_input) ... ok
+test_evidence (test_scholarpdf.ScholarPDFTests.test_evidence) ... ok
+test_formula_filter (test_scholarpdf.ScholarPDFTests.test_formula_filter) ... ok
+test_gold_end_to_end (test_scholarpdf.ScholarPDFTests.test_gold_end_to_end) ... ok
+test_graph_doi_match (test_scholarpdf.ScholarPDFTests.test_graph_doi_match) ... ok
+test_graph_valid_edges (test_scholarpdf.ScholarPDFTests.test_graph_valid_edges) ... ok
+test_keyword_fallback (test_scholarpdf.ScholarPDFTests.test_keyword_fallback) ... ok
+test_layout_mode_single_column (test_scholarpdf.ScholarPDFTests.test_layout_mode_single_column) ... ok
+test_markdown_contains_placeholders_and_sections (test_scholarpdf.ScholarPDFTests.test_markdown_contains_placeholders_and_sections) ... ok
+test_mixed_valid_corrupt (test_scholarpdf.ScholarPDFTests.test_mixed_valid_corrupt) ... ok
+test_no_input (test_scholarpdf.ScholarPDFTests.test_no_input) ... ok
+test_numeric_range (test_scholarpdf.ScholarPDFTests.test_numeric_range) ... ok
+test_recursive_flag_and_same_basename (test_scholarpdf.ScholarPDFTests.test_recursive_flag_and_same_basename) ... ok
+test_untrusted_html_escaped (test_scholarpdf.ScholarPDFTests.test_untrusted_html_escaped) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.955s
+
+OK

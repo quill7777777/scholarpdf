@@ -1,0 +1,282 @@
+{
+  "schema_version": "1.0",
+  "document_id": "pdf-ee3982e915d09dd06e3d7964",
+  "sha256": "ee3982e915d09dd06e3d79643327165e4ec542e60a1721d94adc87561fd7310f",
+  "source_file": "03_chinese_eval.pdf",
+  "page_count": 1,
+  "extraction_mode": "plain",
+  "status": "ok",
+  "metadata": {
+    "/Title": "学术文档检索的融合评估",
+    "/Author": "张明;李华",
+    "/Keywords": "",
+    "/Subject": "Synthetic fixture; not a real research paper"
+  },
+  "title": "学术文档检索的融合评估",
+  "title_source": "pdf_metadata",
+  "title_evidence": [
+    {
+      "page": 1,
+      "line": 1,
+      "text": "学术文档检索的融合评估"
+    }
+  ],
+  "authors": [
+    "张明",
+    "李华"
+  ],
+  "authors_raw": "张明;李华",
+  "authors_source": "pdf_metadata",
+  "authors_evidence": [
+    {
+      "page": 1,
+      "line": 2,
+      "text": "张明;李华"
+    }
+  ],
+  "preamble": [
+    {
+      "page": 1,
+      "line": 1,
+      "text": "学术文档检索的融合评估"
+    },
+    {
+      "page": 1,
+      "line": 2,
+      "text": "张明;李华"
+    },
+    {
+      "page": 1,
+      "line": 3,
+      "text": "示例大学 信息学院"
+    }
+  ],
+  "abstract": "本样本用于检验中文标题、摘要及章节的结构化提取。 所有内容均为人工构造,不代表真实实验结论。",
+  "abstract_evidence": [
+    {
+      "page": 1,
+      "line": 4,
+      "text": "摘要:本样本用于检验中文标题、摘要及章节的结构化提取。"
+    },
+    {
+      "page": 1,
+      "line": 5,
+      "text": "所有内容均为人工构造,不代表真实实验结论。"
+    }
+  ],
+  "keywords": [
+    "文档检索",
+    "融合评估",
+    "sparse indexing"
+  ],
+  "keywords_evidence": [
+    {
+      "page": 1,
+      "line": 6,
+      "text": "关键词:文档检索;融合评估;sparse indexing"
+    }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "heading": "一、引言",
+      "level": 1,
+      "heading_evidence": {
+        "page": 1,
+        "line": 7,
+        "text": "一、引言"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "本文使用两个虚构参考文献[1-2]检验引用图谱。",
+          "evidence": {
+            "page": 1,
+            "line": 8,
+            "text": "本文使用两个虚构参考文献[1-2]检验引用图谱。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "heading": "二、方法",
+      "level": 1,
+      "heading_evidence": {
+        "page": 1,
+        "line": 9,
+        "text": "二、方法"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "定义虚构得分如下。",
+          "evidence": {
+            "page": 1,
+            "line": 10,
+            "text": "定义虚构得分如下。"
+          }
+        },
+        {
+          "type": "equation",
+          "ref": "e1",
+          "text": "[公式 3]",
+          "evidence": {
+            "page": 1,
+            "line": 11,
+            "text": "z = x + y (3)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "heading": "三、结果",
+      "level": 1,
+      "heading_evidence": {
+        "page": 1,
+        "line": 12,
+        "text": "三、结果"
+      },
+      "content": [
+        {
+          "type": "caption",
+          "ref": "c1",
+          "text": "图1:融合得分示意",
+          "evidence": {
+            "page": 1,
+            "line": 13,
+            "text": "图1:融合得分示意"
+          }
+        },
+        {
+          "type": "caption",
+          "ref": "c2",
+          "text": "表1:虚构变量设置",
+          "evidence": {
+            "page": 1,
+            "line": 14,
+            "text": "表1:虚构变量设置"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "heading": "四、结论",
+      "level": 1,
+      "heading_evidence": {
+        "page": 1,
+        "line": 15,
+        "text": "四、结论"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "本测试不用于推断真实科研质量。",
+          "evidence": {
+            "page": 1,
+            "line": 16,
+            "text": "本测试不用于推断真实科研质量。"
+          }
+        }
+      ]
+    }
+  ],
+  "captions": [
+    {
+      "id": "c1",
+      "kind": "figure",
+      "label": "1",
+      "caption": "融合得分示意",
+      "text": "图1:融合得分示意",
+      "section_id": "s3",
+      "evidence": {
+        "page": 1,
+        "line": 13,
+        "text": "图1:融合得分示意"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "table",
+      "label": "1",
+      "caption": "虚构变量设置",
+      "text": "表1:虚构变量设置",
+      "section_id": "s3",
+      "evidence": {
+        "page": 1,
+        "line": 14,
+        "text": "表1:虚构变量设置"
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "e1",
+      "label": "3",
+      "raw_text": "z = x + y (3)",
+      "section_id": "s2",
+      "evidence": {
+        "page": 1,
+        "line": 11,
+        "text": "z = x + y (3)"
+      }
+    }
+  ],
+  "references": [
+    {
+      "id": "r1",
+      "label": "1",
+      "text": "Chen, M. (2025). Graph Signals for Document Retrieval. Fixture Notes.",
+      "year": "2025",
+      "doi": null,
+      "title_hint": "Graph Signals for Document Retrieval",
+      "evidence": [
+        {
+          "page": 1,
+          "line": 18,
+          "text": "[1] Chen, M. (2025). Graph Signals for Document Retrieval. Fixture Notes."
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "label": "2",
+      "text": "Lin, R. (2025). Sparse Indexing for Research Archives. Fixture Notes.",
+      "year": "2025",
+      "doi": null,
+      "title_hint": "Sparse Indexing for Research Archives",
+      "evidence": [
+        {
+          "page": 1,
+          "line": 19,
+          "text": "[2] Lin, R. (2025). Sparse Indexing for Research Archives. Fixture Notes."
+        }
+      ]
+    }
+  ],
+  "citation_mentions": [
+    {
+      "type": "numeric",
+      "marker": "[1-2]",
+      "labels": [
+        "1",
+        "2"
+      ],
+      "section_id": "s1",
+      "evidence": {
+        "page": 1,
+        "line": 8,
+        "text": "本文使用两个虚构参考文献[1-2]检验引用图谱。"
+      },
+      "reference_ids": [
+        "r1",
+        "r2"
+      ],
+      "unresolved_labels": []
+    }
+  ],
+  "warnings": [],
+  "extracted_line_count": 19
+}
